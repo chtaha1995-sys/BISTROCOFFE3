@@ -1,0 +1,7 @@
+{
+  "name": "Bistro Coffee - بيسترو كوفي",
+  "description": "A premium loyalty and ordering application for Bistro Coffee, featuring a 3D loyalty card system, order management for admins/cashiers, and an elegant Qatari heritage-inspired design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
